@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UNC-scripter/auto-code-/refs/heads/main/.lua"))()
